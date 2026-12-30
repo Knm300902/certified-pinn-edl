@@ -29,7 +29,7 @@ Frequent entries of `res`: `err_*` relative L2 error against the spectral refere
 | `results/cost` | timing of a classical finite-volume solver (`src/cost.py`) |
 | `results/verification` | finite-volume solutions against the spectral references (`checks/finite_volume`) |
 | `results/earlier/baseline_runs.csv` | 136 runs of an earlier three-field code; used only to test the error bound and the loss law |
-| `results/earlier/design_first_run` | an earlier training of the design network, kept as a record |
+| `results/earlier/design_first_run` | an earlier training of the design network, kept as a record; `d.log` is its original output, whose bounds are larger because `design.json` and `chart.csv` were evaluated again later with a sharper bound |
 | `output` | tables, figures, numbers and csv files written by `analysis/analyse.py` |
 
 ## Runs kept as a record only
