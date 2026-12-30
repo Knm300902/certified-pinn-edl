@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you refer to this code or its results, please cite the paper."
+type: software
+title: "Code and results for: Physics-informed neural networks with computable error bounds for electroosmotic flow and ion transport with thin electric double layers"
+authors:
+  - family-names: Nguyen
+    given-names: Manh-Khiem
+    affiliation: "School of Mechanical Engineering, Hanoi University of Science and Technology"
+  - family-names: Pham
+    given-names: Van-Sang
+    affiliation: "School of Mechanical Engineering, Hanoi University of Science and Technology"
+repository-code: "https://github.com/Knm300902/certified-pinn-edl"
+license-url: "https://github.com/Knm300902/certified-pinn-edl/blob/main/LICENSE"
+# After publication: add version, date-released, doi and a preferred-citation entry for the article.

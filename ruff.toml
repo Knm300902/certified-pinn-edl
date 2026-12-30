@@ -1,0 +1,9 @@
+line-length = 140
+
+[lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E402", "E501", "E702", "E731", "E741"]
+exclude = ["archive/**"]
+
+[format]
+exclude = ["archive/**"]

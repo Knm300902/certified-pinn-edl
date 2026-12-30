@@ -1,0 +1,81 @@
+e1: 270 runs, 0 failed
+ThreeField: 270 runs, violations 0, largest error/bound 1, median 0.104
+e1 lam=0.1: share of variance of log10 err: form 0.61, bc 0.06, pts 0.04
+e1 lam=0.01: share of variance of log10 err: form 0.77, bc 0.05, pts 0.01
+e1 lam=0.001: share of variance of log10 err: form 0.50, bc 0.23, pts 0.01
+e1b: 150 runs, 0 failed
+earlier runs: 136, bound violated in 0, largest error/bound 0.256
+loss law, S<0.3: 130 runs, error/law median 0.38, range 0.018 to 0.96
+ThreeFieldMap: 150 runs, violations 0, largest error/bound 0.247, median 0.0593
+soft three-field, S>=1.5: 15 runs, cmin<0 in 14, |C(1)-1|>0.1 in 14, median err 29.2
+e3: 105 runs, 0 failed
+e3b: 110 runs, 0 failed
+e3b single: K=2 lam=0.01 median 5.48, K=2 lam=0.001 median 194, K=20 lam=0.1 median nan
+e3b wbc=10: K=2 lam=0.01 median 0.0625, K=2 lam=0.001 median 11.7, K=20 lam=0.1 median nan
+e3b wbc=100: K=2 lam=0.01 median 0.0907, K=2 lam=0.001 median 14.8, K=20 lam=0.1 median 0.000458
+e3b wbc=1000: K=2 lam=0.01 median 0.202, K=2 lam=0.001 median 23.8, K=20 lam=0.1 median nan
+e3b gradnorm: K=2 lam=0.01 median 0.0509, K=2 lam=0.001 median 11.4, K=20 lam=0.1 median nan
+e3b n: K=2 lam=0.01 median 0.055, K=2 lam=0.001 median 12, K=20 lam=0.1 median nan
+e3b width: K=2 lam=0.01 median 0.0725, K=2 lam=0.001 median 14.8, K=20 lam=0.1 median nan
+e3b depth: K=2 lam=0.01 median 0.0343, K=2 lam=0.001 median 9.58, K=20 lam=0.1 median nan
+e3b fourier: K=2 lam=0.01 median 1.14, K=2 lam=0.001 median 48.1, K=20 lam=0.1 median nan
+e3b positive: K=2 lam=0.01 median 0.0433, K=2 lam=0.001 median 10.8, K=20 lam=0.1 median 0.000533
+ThreeFieldChanges: 110 runs, violations 0, largest error/bound 0.306, median 0.202
+e2: 600 runs, 0 failed
+OneField: 522 runs, violations 0, largest error/bound 0.78, median 0.354
+e2 new S=0.5: median err 2.67e-09 max 4.96e-05, bound median 1.54e-08 max 9.82e-05, n_final [np.int64(500)], time 30s
+e2 new S=1: median err 2.99e-09 max 4.57e-05, bound median 1.55e-08 max 9.59e-05, n_final [np.int64(500)], time 33s
+e2 new S=2: median err 1.4e-08 max 3.79e-05, bound median 1.12e-07 max 8.99e-05, n_final [np.int64(500)], time 36s
+e2 new S=5: median err 2.4e-06 max 5.31e-05, bound median 6.28e-06 max 0.000101, n_final [np.int64(500), np.int64(1000), np.int64(2000), np.int64(4000)], time 159s
+e2 new S=10: median err 1.36e-05 max 9.18e-05, bound median 4.18e-05 max 0.000153, n_final [np.int64(500), np.int64(1000), np.int64(2000), np.int64(4000), np.int64(8000)], time 84s
+e2b: 150 runs, 0 failed
+Published: 145 runs, violations 0, largest error/bound 0.994, median 0.491
+e2b stretched: median time 353s, failures (err>0.1) 2 of 75
+e2b corrector: median time 135s, failures (err>0.1) 7 of 75
+e4: 140 runs, 0 failed
+Points: 120 runs, violations 0, largest error/bound 0.732, median 0.214
+e6: 120 runs, 0 failed
+Electrolytes: 120 runs, violations 0, largest error/bound 0.611, median 0.217
+e10: 120 runs, 0 failed
+e10b: 60 runs, 0 failed
+CurvedPotential: 60 runs, violations 0, largest error/bound 0.665, median 0.602
+CurvedVelocity: 60 runs, violations 0, largest error/bound 0.325, median 0.0612
+CurvedMax: 60 runs, violations 0, largest error/bound 0.552, median 0.15
+e10b on twice as many points: certificate changes by at most 9.1e-13, flow-rate bound 2.5e-04, maximum norm -1.1e-03..1.3e-02
+e10b: err median of cells see table, max 1.17e-03; certificate max 1.78e-03, ratio cert/err 1.50..3.79; tolerance reached 6/60: {('circle', 2.0, 0.001): 5, ('circle', 5.0, 0.001): 1}; U err max 1.6e-04, U cert max 1.0e-03; min S on the grid 0.489 S0
+e10 old arm (record only): err max 1.59e-03, certificate max 2.39e-03
+e10: time smooth 18.8 min, soft 15.9 min, soft err 0.00085..1.7
+e7: 475 runs, 0 failed
+membrane weighted error / (R/2): max 1.61 (not covered by the theorem because J, A differ)
+e7 three K=2: median err 0.413, max 1.52, err_J max 0.148
+e7 three K=10: median err 0.127, max 0.703, err_J max 0.241
+e7 three K=20: median err 0.222, max 1.56, err_J max 1
+e7 slotboom K=2: median err 6.12e-05, max 0.000446, err_J max 8.2e-06
+e7 slotboom K=5: median err 0.00013, max 0.00134, err_J max 1.35e-05
+e7 slotboom K=10: median err 0.000883, max 0.0742, err_J max 0.00935
+e7 slotboom K=20: median err 0.0119, max 0.599, err_J max 0.133
+e7 reduced|linear K=2: median err 7.21e-06, max 3.04e-05, err_J max 1.46e-06
+e7 reduced|linear K=5: median err 5.43e-06, max 18.5, err_J max 0.47
+e7 reduced|linear K=10: median err 1.23e-05, max 0.00123, err_J max 5.64e-05
+e7 reduced|linear K=20: median err 1.32e-05, max 0.00109, err_J max 3.91e-05
+e7 reduced|matched K=2: median err 9.27e-07, max 4.53e-06, err_J max 2.94e-07
+e7 reduced|matched K=5: median err 4.89e-06, max 2.38e-05, err_J max 1.1e-06
+e7 reduced|matched K=10: median err 9.18e-06, max 0.000274, err_J max 2.02e-05
+e7 reduced|composite K=2: median err 6.72e-06, max 2.49e-05, err_J max 6.99e-06
+e7 reduced|composite K=5: median err 6.49e-06, max 0.000167, err_J max 2.33e-05
+e7 reduced|composite K=10: median err 2.25e-06, max 2.55e-05, err_J max 5.84e-07
+e7 reduced|composite K=20: median err 2.08e-06, max 6.05e-05, err_J max 2.7e-06
+e7 reduced|composite K=25: median err 1.97e-06, max 5.64e-05, err_J max 1.89e-06
+e1a: 75 runs, 0 failed
+e5: 90 runs, 0 failed
+FlowPotential: 90 runs, violations 0, largest error/bound 0.723, median 0.31
+FlowVelocity: 90 runs, violations 0, largest error/bound 0.101, median 0.0137
+e8: 10 runs, 0 failed
+e8: violations 0, cert<1e-2 0.999, cert<1e-3 0.985
+e5m: 60 runs, 0 failed
+MatchedPotential: 60 runs, violations 0, largest error/bound 0.321, median 0.252
+MatchedVelocity: 60 runs, violations 0, largest error/bound 0.0343, median 0.0224
+e9: 5 runs, 0 failed
+e9: violations phi 0 vel 0 rate 0, training 399 min, query 0.793s, reference 0.417s
+design: {"train_time": 3418.6400117999874, "err_max": 1.671213300422775e-05, "err_med": 6.056957758244345e-08, "bound_max": 0.0035620738251016704, "violations": 0, "t_query": 0.006424900027923286, "inv_med": 3.331139198482283e-08, "inv_max": 4.956888830649326e-06, "inv_bound_max": 0.00012499296271205104, "inv_bound_med": 1.0540593333992446e-05, "inv_viol": 0, "inv_iter": 6.0, "t_inverse": 0.07024048000341282}
+classical solver below 1e-4 error: 0.33 to 1.08 ms

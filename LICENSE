@@ -1,0 +1,40 @@
+Copyright (c) 2026 Manh-Khiem Nguyen and Van-Sang Pham. All rights reserved.
+
+This licence covers everything in this repository: source code, Lean sources,
+result data, tables, figures and documentation ("the Material").
+
+1. Permission granted. You may download the Material, and run the code on your
+   own or your institution's computers, free of charge, for one purpose only:
+   to check the results of the paper
+
+     M.-K. Nguyen, V.-S. Pham, "Physics-informed neural networks with
+     computable error bounds for electroosmotic flow and ion transport with
+     thin electric double layers"
+
+   Editors and reviewers may do the same as part of peer review. You may make
+   the copies and local changes that this check needs, and you may report its
+   outcome.
+
+2. Everything else needs prior written permission from the copyright holders.
+   This includes using the Material or parts of it in other research, software
+   or products, publishing or passing on original or modified copies, and
+   commercial use.
+
+3. Copies made under section 1 must keep this notice.
+
+4. Rights that the law, or the terms of service of the platform that hosts this
+   repository, give you regardless of this licence are not affected.
+
+5. Third-party software that the code depends on (among others PyTorch, NumPy,
+   SciPy, pandas, Matplotlib, Lean and Mathlib) is not part of the Material and
+   stays under its own licences.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE MATERIAL OR ITS USE.
+
+To ask for permission, open an issue in this repository or write to the
+corresponding author of the paper.

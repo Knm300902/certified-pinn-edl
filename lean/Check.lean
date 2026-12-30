@@ -1,0 +1,36 @@
+import PnpProofs
+open PNP
+#print axioms lemma_mp
+#print axioms Setup.thm1_i
+#print axioms Setup.thm1_ii
+#print axioms Setup.thm1_iii
+#print axioms Setup.certificate
+#print axioms h21_lower
+#print axioms hst_pos
+#print axioms pb_nonneg
+#print axioms grahame
+#print axioms Setup.mean_velocity
+#print axioms three_field
+#print axioms signal_i
+#print axioms signal_sharp
+#print axioms signal_ii
+#print axioms signal_law
+#print axioms membrane_bound
+#print axioms membrane_unique
+#print axioms mode
+#print axioms rate
+#print axioms rate_err
+#print axioms b2dphi_1
+#print axioms b2dphi_2
+#print axioms poincare
+#print axioms hardy
+#print axioms infsup
+#print axioms sinf_mono
+#print axioms stokes_grad
+#print axioms b2du
+#print axioms b2simple
+#print axioms CurvedSetup.curved_l2
+#print axioms CurvedSetup.curved_sup
+#print axioms CurvedSetup.curved_grad
+#print axioms curvedU
+#print axioms beta_sharp

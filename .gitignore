@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+.lake/
+
+# unpacked runs (scripts/unpack_results.py); the archives in results/raw are tracked
+/results/e[0-9]*/
+/results/first_campaign/
+/smoke/
+/output/figures/*.png
