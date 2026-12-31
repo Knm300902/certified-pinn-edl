@@ -27,10 +27,12 @@ A GPU is not needed: all runs use double precision on the CPU with one thread pe
     python scripts/unpack_results.py
     python analysis/analyse.py
     python analysis/sharpness.py output/csv output/tables
+    python analysis/choice.py output/csv output/tables
 
 This rewrites `output/`: LaTeX tables, figures, `numbers.tex` (numbers quoted in the text), `checks.txt` (run counts, violated bounds,
 largest error/bound ratios) and one csv file per suite. `sharpness.py` compares every bound with the true error (`tables/sharp.tex`) and counts the distinct comparisons;
-runs that contain the same trained potential are counted once. The version stored here is the one of the paper.
+runs that contain the same trained potential are counted once. `choice.py` sorts the runs for a plane charged wall by layer thickness and
+wall charge and counts the runs with an error below 1 % (`tables/choice.tex`). The version stored here is the one of the paper.
 
 ## Tests and checks
 
