@@ -34,3 +34,6 @@ open PNP
 #print axioms CurvedSetup.curved_grad
 #print axioms curvedU
 #print axioms beta_sharp
+#print axioms Setup.residual_form
+#print axioms Setup.efficiency
+#print axioms no_L2_efficiency

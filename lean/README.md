@@ -4,13 +4,14 @@ Lean 4.37.1 with Mathlib v4.37.1. In this folder:
 
     lake exe cache get
     lake build
-    lake env lean Check.lean      # prints the axioms used by the 34 main theorems; stored output: axioms.log
+    lake env lean Check.lean      # prints the axioms used by the 37 main theorems; stored output: axioms.log
 
 There is no `sorry`, `admit` or additional axiom. All main theorems use only `propext`, `Classical.choice` and `Quot.sound`.
 
 | part of the paper | theorems | file |
 |---|---|---|
 | maximum principle; one-field bounds | `lemma_mp`; `Setup.thm1_i`, `thm1_ii`, `thm1_iii` | OneField |
+| residual and error in both directions; no lower bound in the L² norm alone | `Setup.residual_form`, `Setup.efficiency`, `no_L2_efficiency` | Efficiency |
 | reaction terms of the 2:1 and steric models | `h21_lower`, `hst_pos` | Models |
 | three-field bound | `three_field` | ThreeField |
 | size of the layer in the loss; loss law | `signal_i`, `signal_sharp`, `signal_ii`, `signal_law` | Signal |

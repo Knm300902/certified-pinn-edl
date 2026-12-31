@@ -32,3 +32,6 @@
 'PNP.CurvedSetup.curved_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PNP.curvedU' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PNP.beta_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNP.Setup.residual_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNP.Setup.efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNP.no_L2_efficiency' depends on axioms: [propext, Classical.choice, Quot.sound]
