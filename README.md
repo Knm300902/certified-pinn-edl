@@ -2,8 +2,8 @@
 
 Code, results and formal proofs for the paper
 
-> M.-K. Nguyen, V.-S. Pham, *Physics-informed neural networks with computable error bounds for electroosmotic flow and ion transport
-> with thin electric double layers* (manuscript).
+> M.-K. Nguyen, V.-S. Pham, *Layer-uniform a posteriori error bounds with explicit constants for electrokinetic problems with thin
+> double layers* (manuscript).
 > School of Mechanical Engineering, Hanoi University of Science and Technology, Hanoi, Vietnam.
 
 The networks solve the Poisson–Boltzmann equation, the steady Poisson–Nernst–Planck equations at an ion-selective wall and
@@ -26,9 +26,11 @@ A GPU is not needed: all runs use double precision on the CPU with one thread pe
 
     python scripts/unpack_results.py
     python analysis/analyse.py
+    python analysis/sharpness.py output/csv output/tables
 
 This rewrites `output/`: LaTeX tables, figures, `numbers.tex` (numbers quoted in the text), `checks.txt` (run counts, violated bounds,
-largest error/bound ratios) and one csv file per suite. The version stored here is the one of the paper.
+largest error/bound ratios) and one csv file per suite. `sharpness.py` compares every bound with the true error (`tables/sharp.tex`) and counts the distinct comparisons;
+runs that contain the same trained potential are counted once. The version stored here is the one of the paper.
 
 ## Tests and checks
 
@@ -83,7 +85,7 @@ cases by more, between processors and library versions.
 | folder | content |
 |---|---|
 | `src` | networks, trial functions, error bounds, optimisers, reference solvers; `suites.py` defines the runs, `campaign.py` runs them |
-| `analysis` | script for all tables and figures |
+| `analysis` | scripts for all tables and figures |
 | `output` | its output |
 | `results` | archives of all runs and the smaller result files, described in [docs/DATA.md](docs/DATA.md) |
 | `tests`, `checks` | tests and longer numerical checks |
